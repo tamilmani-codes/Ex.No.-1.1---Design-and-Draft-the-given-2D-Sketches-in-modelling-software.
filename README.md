@@ -4,10 +4,6 @@
 
 To sketch the given drawing with dimensions using fusion 360 tool.
 
-##DATE
-
-30/11/2026
-
 ## REQUIREMENTS
 
   1. Autodesk fusion 360
